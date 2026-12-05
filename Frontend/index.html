@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Notes Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Digital Notes Management System</h1>
+
+        <h2>Notes Details</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Note ID</th>
+                    <th>Title</th>
+                    <th>Content</th>
+                    <th>Category</th>
+                    <th>Priority</th>
+                    <th>Is Pinned</th>
+                    <th>Created Date</th>
+                    <th>Last Updated Date</th>
+                </tr>
+            </thead>
+
+            <tbody id="notesTable">
+                <tr>
+                    <td colspan="8">Loading notes...</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
